@@ -1,3 +1,9 @@
+---
+layout: default
+title: Model Research Write-up
+permalink: /writeup/
+---
+
 # Cross-Sectional Stock Returns Prediction with Temporal-Stability Feature Selection
 
 *A research write-up on modeling anonymized stock market data with regularized gradient boosted trees.*
