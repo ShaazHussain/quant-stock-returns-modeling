@@ -4,7 +4,7 @@ title: Model Research Write-up
 permalink: /writeup/
 ---
 
-# Cross-Sectional Stock Returns Prediction with Temporal-Stability Feature Selection
+# Cross-Sectional Stock Returns Prediction with Temporal Stability Feature Selection
 
 *A research write-up on modeling anonymized stock market data with regularized gradient boosted trees.*
 
@@ -18,7 +18,7 @@ In the latest fold table supplied for this write-up, the 10-fold experiment cove
 
 > **Scope:** This is a competition-oriented research framework. IC and competition diagnostics are predictive-performance measures; they are not, by themselves, evidence of a fully costed or deployable trading strategy.
 
-## 1. Problem setting
+## 1. Introduction and Problem Statement
 
 The task is a cross-sectional prediction problem over a panel of assets and time periods. Each observation represents an asset in a particular period and contains a set of anonymized input features. The model produces a continuous prediction for each observation. Predictions are evaluated within each period by measuring how well the cross-sectional ordering agrees with the target.
 
@@ -59,7 +59,7 @@ flowchart TD
     K --> L[Average fold-model predictions at inference]
 ```
 
-## 3. Temporal-stability feature selection
+## 3. Temporal stability feature selection
 
 ### Motivation
 
@@ -123,7 +123,7 @@ The resulting selection keeps half of the candidate features, prioritizing impor
 
 The method is therefore consistent across the artifacts, while the exact window set and model-family configuration differ between the logged LightGBM experiment and the uploaded LightGBM–XGBoost implementation. These should be treated as related experiment versions, not silently combined into one exact run configuration.
 
-## 4. Predictive model
+## 4. Predictive model training
 
 ### Model families
 
