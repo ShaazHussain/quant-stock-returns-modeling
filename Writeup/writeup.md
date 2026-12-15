@@ -249,6 +249,11 @@ The project has been evaluated in multiple anonymized market-prediction competit
 | Competition prize winnings | **Around $120** |
 | Prediction IC | **Approximately 0.06** |
 
+<img width="1581" height="570" alt="Screenshot 2026-12-15 215430" src="https://github.com/user-attachments/assets/1b7e7c89-645e-406b-903d-4a439b1981ce" />
+<img width="1522" height="645" alt="Screenshot 2026-06-30 194844" src="https://github.com/user-attachments/assets/2bea540b-a3c6-4cbe-b4ea-914c80adbdd9" />
+
+
+
 ### Detailed Evaluation Metrics for the last two months of 2026
 
 | Metric | Reported value |
